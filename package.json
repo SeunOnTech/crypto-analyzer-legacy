@@ -4,7 +4,7 @@
     "description": "Legacy Crypto Portfolio Analysis Tool",
     "main": "src/portfolio.js",
     "scripts": {
-        "start": "node src/portfolio.js",
+        "start": "node src/server.js",
         "test": "echo \"Error: no test specified\" && exit 1"
     },
     "keywords": [
