@@ -1,0 +1,21 @@
+{
+    "name": "crypto-analyzer",
+    "version": "1.0.0",
+    "description": "Legacy Crypto Portfolio Analysis Tool",
+    "main": "src/portfolio.js",
+    "scripts": {
+        "start": "node src/portfolio.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "crypto",
+        "finance",
+        "legacy"
+    ],
+    "author": "Legacy Dev",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^0.21.0",
+        "moment": "^2.29.0"
+    }
+}
